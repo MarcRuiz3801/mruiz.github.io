@@ -749,7 +749,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      height: 82px;
+      aspect-ratio: 1 / 1;
       border: 1px solid hsl(var(--hue) 90% 70% / 0.18);
       border-radius: 14px;
       background:
@@ -1086,7 +1086,7 @@
 
       .servei { padding: 11px; min-height: 172px; }
 
-      .card-media { height: 66px; }
+      .card-media { aspect-ratio: 1 / 1; height: auto; }
 
       .card-glyph { font-size: 1.6rem; }
     }
@@ -1099,6 +1099,62 @@
       }
 
       .servei { opacity: 1; transform: none; }
+    }
+
+    /* Tema claro: sin degradados, botones/acentos azul sólido */
+    :root[data-theme="light"] body::before,
+    :root[data-theme="light"] .aura,
+    :root[data-theme="light"] .servei::before,
+    :root[data-theme="light"] .card-media::before,
+    :root[data-theme="light"] .card-media::after {
+      background: none !important;
+      animation: none !important;
+    }
+
+    :root[data-theme="light"] .card-media {
+      background: #dbeafe !important;
+    }
+
+    :root[data-theme="light"] .boto-tornar,
+    :root[data-theme="light"] .reset-btn,
+    :root[data-theme="light"] .scroll-top,
+    :root[data-theme="light"] .chip.active,
+    :root[data-theme="light"] .card-badge,
+    :root[data-theme="light"] .card-play {
+      background: #2563eb !important;
+      color: #ffffff !important;
+      border-color: #2563eb !important;
+      box-shadow: none !important;
+      -webkit-text-fill-color: #ffffff !important;
+    }
+
+    :root[data-theme="light"] .boto-tornar:hover,
+    :root[data-theme="light"] .reset-btn:hover,
+    :root[data-theme="light"] .scroll-top:hover,
+    :root[data-theme="light"] .chip.active:hover,
+    :root[data-theme="light"] .card-play:hover {
+      background: #1d4ed8 !important;
+      border-color: #1d4ed8 !important;
+      color: #ffffff !important;
+    }
+
+    :root[data-theme="light"] .reset-site,
+    :root[data-theme="light"] .reset-site:hover,
+    :root[data-theme="light"] .reset-site:focus-visible {
+      background: transparent !important;
+      color: #64748b !important;
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      -webkit-text-fill-color: #64748b !important;
+    }
+
+    :root[data-theme="light"] .search-wrap,
+    :root[data-theme="light"] .servei,
+    :root[data-theme="light"] .chip,
+    :root[data-theme="light"] header,
+    :root[data-theme="light"] footer {
+      background-image: none !important;
     }
   </style>
 </head>
@@ -1164,23 +1220,21 @@
       <article class="servei">
         <h3>Silver Shell (Mi juego)</h3>
         <a href="https://github.com/MarcRuiz3801/Silver-Shell/releases/latest/download/Silver-Shell_setup.exe" class="boto-tornar">Descargar</a>
-      </article> 
+      </article>
 
-      <div class="detalls-categoria" id="llista-jocs">
-      <!-- Jocs principals i destacats -->
       <article class="servei">
         <h3>GTA V (Balanceado)</h3>
-        <a href="https://gta5-87g.pages.dev/?low=1&fps=60&res=1280x720&shadows=0" class="boto-tornar">Descargar</a>
+        <a href="https://gta5-87g.pages.dev/?low=1&fps=60&res=1280x720&shadows=0" class="boto-tornar">Jugar</a>
       </article>
-        
+
       <article class="servei">
         <h3>GTA V (Alto)</h3>
-        <a href="https://gta5-87g.pages.dev/?low=0&fps=60&res=1920x1080&shadows=1" class="boto-tornar">Descargar</a>
+        <a href="https://gta5-87g.pages.dev/?low=0&fps=60&res=1920x1080&shadows=1" class="boto-tornar">Jugar</a>
       </article>
-     
+
       <article class="servei">
         <h3>GTA V (Bajo)</h3>
-        <a href="https://gta5-87g.pages.dev/?low=1&fps=30&res=1280x720&shadows=0" class="boto-tornar">Descargar</a>
+        <a href="https://gta5-87g.pages.dev/?low=1&fps=30&res=1280x720&shadows=0" class="boto-tornar">Jugar</a>
       </article>
 
       <article class="servei">

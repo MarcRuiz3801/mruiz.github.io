@@ -689,6 +689,43 @@
 
       .targeta { opacity: 1; transform: none; }
     }
+
+    /* Tema claro: sin degradados, botones azul sólido */
+    :root[data-theme="light"] body::before,
+    :root[data-theme="light"] .aura,
+    :root[data-theme="light"] .header-glow,
+    :root[data-theme="light"] .btn-primary::after,
+    :root[data-theme="light"] .targeta::before,
+    :root[data-theme="light"] .targeta::after {
+      background: none !important;
+      animation: none !important;
+    }
+
+    :root[data-theme="light"] .btn-primary,
+    :root[data-theme="light"] .boto-tornar,
+    :root[data-theme="light"] .theme-toggle:hover {
+      background: #2563eb !important;
+      color: #ffffff !important;
+      border-color: #2563eb !important;
+      box-shadow: none !important;
+      -webkit-text-fill-color: #ffffff !important;
+    }
+
+    :root[data-theme="light"] .btn-primary:hover,
+    :root[data-theme="light"] .boto-tornar:hover {
+      background: #1d4ed8 !important;
+      border-color: #1d4ed8 !important;
+      color: #ffffff !important;
+    }
+
+    :root[data-theme="light"] .btn-ghost,
+    :root[data-theme="light"] .targeta,
+    :root[data-theme="light"] nav a,
+    :root[data-theme="light"] .servei,
+    :root[data-theme="light"] header,
+    :root[data-theme="light"] footer {
+      background-image: none !important;
+    }
   </style>
 </head>
 
